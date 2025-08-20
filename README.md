@@ -1,0 +1,1 @@
+# emlakakademi1
